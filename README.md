@@ -20,7 +20,7 @@
 
 <!-- ═══════════════════════════ A VIRADA ═══════════════════════════ -->
 <p align="center">
-  <img src="./assets/stack-shift.svg" width="100%" alt="Stack de frameworks sendo riscada e substituída por Engenharia de Software × IA × Multi-Agent Systems"/>
+  <img src="./assets/stack-shift.svg?v=2" width="100%" alt="Stack de frameworks sendo riscada e substituída por Engenharia de Software × IA × Multi-Agent Systems"/>
 </p>
 
 ## 🧬 `whoami`
