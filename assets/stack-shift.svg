@@ -11,7 +11,7 @@
 <rect x="1" y="1" width="898" height="298" rx="14" fill="#0d1117" stroke="#30363d"/>
 <path d="M1 15a14 14 0 0 1 14-14h870a14 14 0 0 1 14 14v25H1z" fill="#161b22"/>
 <circle cx="24" cy="21" r="6" fill="#ff5f56"/><circle cx="44" cy="21" r="6" fill="#ffbd2e"/><circle cx="64" cy="21" r="6" fill="#27c93f"/>
-<text x="450.0" y="26" font-size="13" fill="#8b949e" text-anchor="middle">thiago@daringtech: ~/carreira</text>
+<text x="450.0" y="26" font-size="13" fill="#8b949e" text-anchor="middle">thiago@lopes: ~/carreira</text>
 <text class="c1" x="40" y="78" font-size="17" fill="#6272a4">$ <tspan fill="#f8f8f2">cat</tspan> <tspan fill="#50fa7b">stack.txt</tspan>  <tspan fill="#6272a4">// só empilhar framework?</tspan></text>
 <g class="g0"><rect x="40" y="110" width="123.8" height="38" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="55" cy="129.0" r="5" fill="#dd0031"/><text x="68" y="135.5" font-size="19" fill="#e6edf3" textLength="79.8" lengthAdjust="spacingAndGlyphs">Angular</text><line class="s0 strike" x1="36" y1="129.0" x2="167.8" y2="129.0"/></g>
 <g class="g1"><rect x="175.8" y="110" width="112.4" height="38" rx="8" fill="#161b22" stroke="#30363d"/><circle cx="190.8" cy="129.0" r="5" fill="#e0234e"/><text x="203.8" y="135.5" font-size="19" fill="#e6edf3" textLength="68.4" lengthAdjust="spacingAndGlyphs">NestJS</text><line class="s1 strike" x1="171.8" y1="129.0" x2="292.2" y2="129.0"/></g>
