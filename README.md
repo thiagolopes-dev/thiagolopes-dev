@@ -14,7 +14,6 @@
   <a href="https://www.linkedin.com/in/thiagoolopes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://instagram.com/thiagolopes.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
   <a href="https://twitter.com/th14goh"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=thiagolopes-dev&style=for-the-badge&color=ff79c6&label=VISITAS"/>
 </p>
 
 <br/>
@@ -109,12 +108,9 @@ const thiago = {
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagolopes-dev&layout=compact&langs_count=8&theme=dracula&hide_border=true&bg_color=0d1117"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=thiagolopes-dev&theme=dracula&hide_border=true&background=0d1117" width="62%"/>
+  <img src="https://streak-stats.demolab.com?user=thiagolopes-dev&theme=dracula&hide_border=true&background=0d1117" height="170"/>
 </p>
 
-<p align="center">
-  <a href="https://codetime.dev"><img src="https://img.shields.io/endpoint?style=for-the-badge&color=bd93f9&url=https%3A%2F%2Fapi.codetime.dev%2Fshield%3Fid%3D792%26project%3D%26in%3D0" alt="Code Time"/></a>
-</p>
 
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
 <p align="center">
