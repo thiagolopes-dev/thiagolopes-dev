@@ -1,65 +1,129 @@
-<h2 align="center"> { saudação: "Olá, me chamo", nome: "Thiago Lopes" } </h2>
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,50:ff79c6,100:8be9fd&height=200&section=header&text=Thiago%20Lopes&fontSize=64&fontColor=0d1117&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20AI-Native%20%C2%B7%20Multi-Agent&descSize=20&descAlignY=58&descColor=0d1117&animation=fadeIn" width="100%"/>
+</p>
 
-<h3> 👨‍💻 Sobre mim</h3>
+<p align="center">
+  <a href="https://thiagolopesdev.com.br">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=8BE9FD&center=true&vCenter=true&width=720&lines=%7B+sauda%C3%A7%C3%A3o%3A+%22Ol%C3%A1%2C+me+chamo%22%2C+nome%3A+%22Thiago+Lopes%22+%7D;Engenharia+de+Software+alinhada+a+IA+%F0%9F%A7%A0;Orquestrando+agentes+em+paralelo+%F0%9F%A4%96%F0%9F%A4%96%F0%9F%A4%96;Spec+%E2%86%92+Agents+%E2%86%92+Review+%E2%86%92+Ship+%F0%9F%9A%80;Vis%C3%A3o+computacional+para+cidades+inteligentes+%F0%9F%91%81%EF%B8%8F;CEO+%40+Daring+Tech+%C2%B7+TGMA+%C2%B7+LabsDev" alt="Typing SVG"/>
+  </a>
+</p>
 
-- 👨🏼‍💻 &nbsp; Meu Perfil <a href="https://thiagolopesdev.com.br">Thiago Lopes Dev</a>
-- 👨🏼‍💻 &nbsp; CEO e Programador Full Cycle em <a href="https://daringtech.com.br">Daring Tech Sistemas</a>
-- 👨🏼‍💻 &nbsp; CEO e Programador Full Cycle em <a href="https://tgma.com.br">TGMA</a>
-- 👨🏼‍💻 &nbsp; CEO e Programador Full Cycle em <a href="https://labsdev.com.br">LabsDev</a>
-- 👨🏼‍💻 &nbsp; Relações Institucionais <a href="https://www.instagram.com/ninho_tech/">Ninho Tech Governança de Ecossistema de Inovação em Arapongas | PR.</a>
-- 🎓 &nbsp; Professor no Curso de Análise e Desenvolvimento de Sistemas em Unopar Arapongas
-- 🎓 &nbsp; Já atuei como Professor no Sesc/Senac Arapongas
-
-
+<p align="center">
+  <a href="https://thiagolopesdev.com.br"><img src="https://img.shields.io/badge/Portfolio-thiagolopesdev.com.br-bd93f9?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/thiagoolopes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://instagram.com/thiagolopes.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://twitter.com/th14goh"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=thiagolopes-dev&style=for-the-badge&color=ff79c6&label=VISITAS"/>
+</p>
 
 <br/>
 
-<div>
-<a href="https://github.com/thiagolopes-dev">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagolopes-dev&layout=compact&langs_count=7&theme=dracula"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=thiagolopes-dev&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-</div>
-  
-  ### Contatos:
-  Me encontre nestas redes sociais.
-<div>
-<a href="https://www.linkedin.com/in/thiagoolopes" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-   <a href="https://twitter.com/th14goh" target="_blank"><img src="https://img.shields.io/badge/-Twitter-%230077B5?style=for-the-badge&logo=twitter&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/thiagolopes.dev" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-</div>
-  <br>
-  ⚡ <h3>Tecnologias</h3>
+<!-- ═══════════════════════════ A VIRADA ═══════════════════════════ -->
+<p align="center">
+  <img src="./assets/stack-shift.svg" width="100%" alt="Stack de frameworks sendo riscada e substituída por Engenharia de Software × IA × Multi-Agent Systems"/>
+</p>
 
-Estas são algumas das tecnologias e ferramentas com as quais trabalho:
+## 🧬 `whoami`
 
-![Angular](https://img.shields.io/badge/-Angular-black?style=flat-square&logo=angular&logoColor=red)
-![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5&logoColor=orange)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3&logoColor=blue)
-![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
-![PrimeNG](https://img.shields.io/badge/-PrimeNG-black?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFyGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDggNzkuMTY0MDM2LCAyMDE5LzA4LzEzLTAxOjA2OjU3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdEV2dD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlRXZlbnQjIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDIyLTA0LTMwVDE5OjU1OjE2LTAzOjAwIiB4bXA6TWV0YWRhdGFEYXRlPSIyMDIyLTA0LTMwVDE5OjU1OjE2LTAzOjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyMi0wNC0zMFQxOTo1NToxNi0wMzowMCIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDo0MzE5NTA0Zi05OTJmLWY0NDEtOWI0Ny0wNjZmMjUxNjQ0ZWIiIHhtcE1NOkRvY3VtZW50SUQ9ImFkb2JlOmRvY2lkOnBob3Rvc2hvcDo1Y2I1Mzg2Yy05ZTY0LTM4NDctYWNlZC0xZGEzNGM0OTU0ZTQiIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1ODA5NzY5NS01ZDA4LTFhNDMtYWZkMS05MDQwNmZiYTRlZjkiIGRjOmZvcm1hdD0iaW1hZ2UvcG5nIiBwaG90b3Nob3A6Q29sb3JNb2RlPSIzIj4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDo1ODA5NzY5NS01ZDA4LTFhNDMtYWZkMS05MDQwNmZiYTRlZjkiIHN0RXZ0OndoZW49IjIwMjItMDQtMzBUMTk6NTU6MTYtMDM6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCAyMS4wIChXaW5kb3dzKSIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6NDMxOTUwNGYtOTkyZi1mNDQxLTliNDctMDY2ZjI1MTY0NGViIiBzdEV2dDp3aGVuPSIyMDIyLTA0LTMwVDE5OjU1OjE2LTAzOjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+ude6MQAAAgBJREFUKJGdkk1IVGEUhp/z3e/qzR+UikEHM5Eoi4I02ghBmzaNhAW5iIigVgVmi6JVq8B2EuWqn1Ug5KZaSIsoFAmDSDQ0AhvEyVIMU3OcYe6932mRI7P23R0OD+85L6+oKtuRBUhL2+YogLbARmeMXlrAWZDnAZUvDTIpKAoc03FEVUlL214gBd75mKWTlmocll84QiKUNQISHzzcoIHXx3U8bTet+gWbKjBDxYET1L16EKFIvTrEMzp9tsf+nn7XXsn+diFKAafMJjgfkqGq40ycHHkWmZ3Vkd/SZCoONhuvtio+8v5plDzXFeeYQ2Bx60dgWokwfwO8xC4DWOIYdUpZYrcFxGQDdYQYmAEoOs56VOPCrKzcf1L42XEZXd8Io3w++tJ5VTO9jwvh8h/xqUGQ2VIwo4RIbE1N90XfNu5BAFQpb0hq8voFK84zSojAHP93yndaEzMc1m/SoNmhkVBV87mxycLq8KdQVfPLb0YLb6nXYQ7pR47uU9UtxyUhwOkqy3ceArjs6OdwfWwiBNzsrT4iVjEECMyXhqMQD/k0nc5PTdiFrh6te9FXUES/dt3wV6bG/YBmDPGoh+RKQYCUUH5F48LdtcGBRnst4a8YyAwOUE7t4g7K7nm4R8UTi80p4Y1vcLdzpG/+wHmVNPcHeL3gsg7wgNZi5bajf5Zv5+2EJpNMAAAAAElFTkSuQmCC&primeng)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-black?style=flat-square&logo=bootstrap&logoColor=63D7C)
-![Ionic](https://img.shields.io/badge/-Ionic-black?style=flat-square&logo=ionic&logoColor=blue)
-![NestJS](https://img.shields.io/badge/-NestJS-black?style=flat-square&logo=nestjs&logoColor=red)
-![Npm](https://img.shields.io/badge/-Npm-black?style=flat-square&logo=npm&logoColor=red)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/-MariaDB-black?style=flat-square&logo=mariadb&logoColor=brown)
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
-![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker&logoColor=blue)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat-square&logo=google-cloud&logoColor=blue)
-![Firebase](https://img.shields.io/badge/Firebase-black?style=flat-square&logo=firebase&logoColor=yellow)
-![Nginx](https://img.shields.io/badge/-Nginx-black?style=flat-square&logo=nginx&logoColor=green)
-![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)
-![Gitlab](https://img.shields.io/badge/-Gitlab-black?style=flat-square&logo=gitlab)
-![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux)
-![VSCode](https://img.shields.io/badge/-VSCode-000000?style=flat-square&logo=visual-studio-code&logoColor=blue)
-![Postman](https://img.shields.io/badge/-Postman-black?style=flat-square&logo=postman&logoColor=red)
-![Insomnia](https://img.shields.io/badge/-Insominia-black?style=flat-square&logo=insomnia&logoColor=blue)
-![Photoshop](https://img.shields.io/badge/-Photoshop-black?style=flat-square&logo=adobephotoshop&logoColor=blue)
-![Tabby](https://img.shields.io/badge/-Tabby-black?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAGTGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDggNzkuMTY0MDM2LCAyMDE5LzA4LzEzLTAxOjA2OjU3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdEV2dD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlRXZlbnQjIiB4bWxuczpwaG90b3Nob3A9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGhvdG9zaG9wLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDIyLTA0LTMwVDIwOjA0OjM2LTAzOjAwIiB4bXA6TWV0YWRhdGFEYXRlPSIyMDIyLTA0LTMwVDIwOjA0OjM2LTAzOjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyMi0wNC0zMFQyMDowNDozNi0wMzowMCIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoyOGE2ZDRkOS1kNTQzLThlNDktOTUwOC0yOGFhNmRiOWZiYjQiIHhtcE1NOkRvY3VtZW50SUQ9ImFkb2JlOmRvY2lkOnBob3Rvc2hvcDowYWM1ZGU4Ny05ZWU3LWU5NGYtODIxYy0yMWYxMjk2YjJjMDUiIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo3MWQwZTNhYy1iOThhLTUyNDItODM1MC03ODQ0OTY4NjBiMDAiIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIGRjOmZvcm1hdD0iaW1hZ2UvcG5nIj4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDo3MWQwZTNhYy1iOThhLTUyNDItODM1MC03ODQ0OTY4NjBiMDAiIHN0RXZ0OndoZW49IjIwMjItMDQtMzBUMjA6MDQ6MzYtMDM6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCAyMS4wIChXaW5kb3dzKSIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6MjhhNmQ0ZDktZDU0My04ZTQ5LTk1MDgtMjhhYTZkYjlmYmI0IiBzdEV2dDp3aGVuPSIyMDIyLTA0LTMwVDIwOjA0OjM2LTAzOjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDxwaG90b3Nob3A6RG9jdW1lbnRBbmNlc3RvcnM+IDxyZGY6QmFnPiA8cmRmOmxpPjk3MTYxMzdBRDM3RkREN0YzRDNFMjcwRTMyRDMyQkI5PC9yZGY6bGk+IDwvcmRmOkJhZz4gPC9waG90b3Nob3A6RG9jdW1lbnRBbmNlc3RvcnM+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+gL9kRgAAAZRJREFUKJFj/P//PwM5gAld4NpfBv6dX//bnP/0Q5pojTtP37DpnrNj47dPXw6/4OFQ2f75u/2tL984CWrk4eJ49+bhO+md648x3Dl2/cCPf0wHzjOxeG99/8EJXSMjuh8dYnM//OCS59fS1GdgYvrPoG+rySCgKhT3++cfNm1OjoPmXOx3sPox1F636feDwwyXj29l4BHkZODn4WBQ4OBexM3CPGf2w0fTtr565YTVRgYGBoY79++xrTx1rcUz3GfiPwaGJ+duP2O4/+s7wzOm/wyx4vzmLkKip7BqhIENjz94nH/8fPsXHk6GR48eMDzctYNhdm6SpL6q2gsWZIVHrjzSOvzoc6yFkdyaK4/eON348MPmL8MvhoubNjC8OnOMwd9Qb5m+qtoLBgYGBhSNX79+Fjpy+GL4i0/fKn5wMDPcvnSW4fqhbQx2ciJnJzZXRZtZWt7EGaoeea1PvrCJSD+5fZJBlvnzl4ywoPToiMhlGP74//8/Ci5pa10kZ+7wv3vS5Dp0OWSMN3DwAYx4JBYAAIPgzhCps6ENAAAAAElFTkSuQmCC)
-![Dbeaver](https://img.shields.io/badge/-DBeaver-black?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAGTGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDggNzkuMTY0MDM2LCAyMDE5LzA4LzEzLTAxOjA2OjU3ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiB4bWxuczpzdEV2dD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL3NUeXBlL1Jlc291cmNlRXZlbnQjIiB4bWxuczpwaG90b3Nob3A9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGhvdG9zaG9wLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHhtcDpDcmVhdGVEYXRlPSIyMDIyLTA0LTMwVDIwOjA3OjUwLTAzOjAwIiB4bXA6TWV0YWRhdGFEYXRlPSIyMDIyLTA0LTMwVDIwOjA3OjUwLTAzOjAwIiB4bXA6TW9kaWZ5RGF0ZT0iMjAyMi0wNC0zMFQyMDowNzo1MC0wMzowMCIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpjMmU5ZDA1Ni1jZGRmLTFiNDktODZhYy03ZDNiNmEzNjFhZWMiIHhtcE1NOkRvY3VtZW50SUQ9ImFkb2JlOmRvY2lkOnBob3Rvc2hvcDpiNzAwMzM0Yi1iMjE5LWUzNDgtYTdmNC0wNTdmNjNmM2RiY2UiIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1M2U2YzllMy1hODlmLTQ2NDItODVmMi04NTliOWRmMzU0YzYiIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiIGRjOmZvcm1hdD0iaW1hZ2UvcG5nIj4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDo1M2U2YzllMy1hODlmLTQ2NDItODVmMi04NTliOWRmMzU0YzYiIHN0RXZ0OndoZW49IjIwMjItMDQtMzBUMjA6MDc6NTAtMDM6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCAyMS4wIChXaW5kb3dzKSIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6YzJlOWQwNTYtY2RkZi0xYjQ5LTg2YWMtN2QzYjZhMzYxYWVjIiBzdEV2dDp3aGVuPSIyMDIyLTA0LTMwVDIwOjA3OjUwLTAzOjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjEuMCAoV2luZG93cykiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDxwaG90b3Nob3A6RG9jdW1lbnRBbmNlc3RvcnM+IDxyZGY6QmFnPiA8cmRmOmxpPjk3MTYxMzdBRDM3RkREN0YzRDNFMjcwRTMyRDMyQkI5PC9yZGY6bGk+IDwvcmRmOkJhZz4gPC9waG90b3Nob3A6RG9jdW1lbnRBbmNlc3RvcnM+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+mgcz4QAAAqpJREFUKJGd0v1PzAEcwPH3netbLlx3quvbFa3SSvJQu0W5fvITRszjxmymeZzGGhsbNjJs5jkkv5yNzaSNPDQRiR16oHkoK5suXdf1cOnhri59/ITfvX96/wEvjYjwP+n+TEvTZ7JmpZKRac3JXbk8LzklaX7stOmmwQGvt6Gh0XH71p0SR82bqleNH0hOmw0igohQ+fgxOzesOuNsrhMRkYC3TZ6U2aWmokz6Xc3iaq2X3ZvWXKh4UI6IoBERNi3LZb7NenZ7/tZ8lBCe379H38AoCTPnEPglxKhmzNEWAErOnrr8ovLlDi2Ap6fTunb9inyUcJ7cLeVbew++8SDcnV1kZKRjjrZQ/ewpj+7YycnJ3O4fHc5GRLBfPl3a+umNFB7eLwf37BIRkWsXz8k8VS/XCgtkqc0qgMQZJ8v4YIeU2q+W6wCyshdkFZ27yOniG3R0uAAY6/3OujUr6O5yY4kwsGBmAonTVLp+OIlPjLdqAUJDQ43p6bM5sq8AVY3iSuE+2lqb0E8xIhodqSlJbFy9mITpKh/eNxJmMhm0AM42Z99Cm431m7fwruohX+ocEDwFr/cnkeFGFCWI3l4v1a/rGPKPERjx9+sAOl1uh8fjztWHx6OM+FFjYnH3DfHidT2Z6akEa8dxefrp9YEaY6Hd2V6nBTh26OhJV/cwM+KiaWn6hDEiikiTgSGfjyJ7GXo1iePFN9m9Nx+9MoErF4pPaAGmmiIduglKUUP1Qz6+fYlGxnG6ewgExjDpFYKUYCrK7xE2KQhPz8B1/+Bo9V85NVXPWDR3xqXzB7bJpUO7JDstSdLiLGKbkyyJEQYxgCzJzrjaWF+LiPyzGqVG4ezs21n5qqFscujEvKFhn1U/MSRsZGS0P9Jsro22xJZ8bW6p0Gg0APwGUtc7FuUdr28AAAAASUVORK5CYII=)
+```ts
+const thiago = {
+  role:       "CEO & Full Cycle Software Engineer",
+  companies:  ["Daring Tech Sistemas", "TGMA", "LabsDev"],
+  ecosystem:  "Ninho Tech — Relações Institucionais · Arapongas/PR",
+  teaching:   ["Prof. ADS @ Unopar Arapongas", "ex-Prof. @ Sesc/Senac Arapongas"],
+  focus:      ["AI-assisted engineering", "multi-agent workflows", "computer vision", "gov integrations"],
+  workflow:   { agents: "2–4 em paralelo", humanInTheLoop: true, mantra: "spec > prompt" },
+  belief:     "IA não substitui engenharia. IA multiplica quem sabe engenharia.",
+} as const;
+```
 
-  <h3>Tempo Dev</h3>
-  Tempinho em projetos realizados
-  <img href="https://codetime.dev" alt="Custom badge" src="https://img.shields.io/endpoint?style=social&url=https%3A%2F%2Fapi.codetime.dev%2Fshield%3Fid%3D792%26project%3D%26in%3D0">
-  
+<p>
+  🏢 <a href="https://daringtech.com.br"><b>Daring Tech Sistemas</b></a> &nbsp;·&nbsp;
+  <a href="https://tgma.com.br"><b>TGMA</b></a> &nbsp;·&nbsp;
+  <a href="https://labsdev.com.br"><b>LabsDev</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/ninho_tech/"><b>Ninho Tech</b></a>
+</p>
+
+<!-- ═══════════════════════════ MULTI-AGENT ═══════════════════════════ -->
+## 🤖 Como eu construo software em 2026
+
+<p align="center">
+  <img src="./assets/multi-agent.svg" width="100%" alt="Fluxo multi-agente: humano → orquestrador → planner, coders, reviewer, tester → ship"/>
+</p>
+
+| Etapa | O que acontece | Quem faz |
+|---|---|---|
+| **1 · Spec** | Problema, contexto e critérios de aceite escritos antes de qualquer linha de código | 👨‍💻 eu |
+| **2 · Plan** | A spec vira tarefas pequenas e independentes | 🤖 planner |
+| **3 · Build** | API e UI evoluem ao mesmo tempo, cada agente no seu terminal | 🤖🤖 coders |
+| **4 · Review** | Diff, segurança, padrões do projeto | 🤖 reviewer + 👨‍💻 eu |
+| **5 · Test** | Unit + e2e antes do merge | 🤖 tester |
+| **6 · Ship** | PR, CI/CD, deploy e observabilidade | ⚙️ pipeline |
+
+> **Engenharia de verdade não sumiu, ela subiu de nível.** Arquitetura, contexto e revisão são o que separa *vibe coding* de software em produção.
+
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+## ⚡ Stack
+
+**🧠 IA & Agentes**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=claude&logoColor=D97757"/>
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-6E56CF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Multi--Agent-Orchestration-ff79c6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+**🎨 Front & Mobile**
+
+<p><img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,html,css,bootstrap,flutter,dart&theme=dark"/></p>
+
+**⚙️ Back-end**
+
+<p><img src="https://skillicons.dev/icons?i=nestjs,nodejs,spring,java,python&theme=dark"/></p>
+
+**🗄️ Dados, Infra & Observabilidade**
+
+<p><img src="https://skillicons.dev/icons?i=mongodb,mysql,docker,nginx,linux,gcp,firebase&theme=dark"/></p>
+<p>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+</p>
+
+**🛠️ Ferramentas**
+
+<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,ps&theme=dark"/></p>
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+## 📊 Métricas
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=thiagolopes-dev&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiagolopes-dev&layout=compact&langs_count=8&theme=dracula&hide_border=true&bg_color=0d1117"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=thiagolopes-dev&theme=dracula&hide_border=true&background=0d1117" width="62%"/>
+</p>
+
+<p align="center">
+  <a href="https://codetime.dev"><img src="https://img.shields.io/endpoint?style=for-the-badge&color=bd93f9&url=https%3A%2F%2Fapi.codetime.dev%2Fshield%3Fid%3D792%26project%3D%26in%3D0" alt="Code Time"/></a>
+</p>
+
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thiagolopes-dev/thiagolopes-dev/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/thiagolopes-dev/thiagolopes-dev/output/github-contribution-grid-snake.svg" alt="snake comendo contribuições"/>
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8be9fd,50:ff79c6,100:bd93f9&height=110&section=footer" width="100%"/>
+</p>

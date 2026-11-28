@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380">
+<defs>
+<linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bd93f9"/><stop offset="1" stop-color="#ff79c6"/></linearGradient>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<path id="p0" d="M200 200 L262 200"/>
+<path id="a1" d="M418 200 C470 200 470 70 530 70"/>
+<path id="a2" d="M418 200 C470 200 470 135 530 135"/>
+<path id="a3" d="M418 200 C470 200 470 200 530 200"/>
+<path id="a4" d="M418 200 C470 200 470 265 530 265"/>
+<path id="a5" d="M418 200 C470 200 470 330 530 330"/>
+<path id="b1" d="M730 70 C760 70 755 200 780 200"/>
+<path id="b2" d="M730 135 C760 135 755 200 780 200"/>
+<path id="b3" d="M730 200 L780 200"/>
+<path id="b4" d="M730 265 C760 265 755 200 780 200"/>
+<path id="b5" d="M730 330 C760 330 755 200 780 200"/>
+</defs>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace}
+.wire{fill:none;stroke:#44475a;stroke-width:2}
+.flow{fill:none;stroke:#8be9fd;stroke-width:2;stroke-dasharray:4 10;animation:flow 1.2s linear infinite;opacity:.8}
+.flow.out{stroke:#50fa7b}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.ring{fill:none;stroke:#ff79c6;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+.ring.d{animation-delay:1.2s}
+@keyframes ring{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+.dot{animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.bar{transform-box:fill-box;transform-origin:0 50%;animation:prog 4s ease-in-out infinite}
+@keyframes prog{0%{transform:scaleX(.05)}70%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+.ship{animation:ship 4s ease-in-out infinite}
+@keyframes ship{0%,60%{fill:#161b22}70%,90%{fill:#14361f}100%{fill:#161b22}}
+</style>
+
+<rect x="1" y="1" width="898" height="378" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" font-size="14" fill="#6272a4">// meu fluxo: <tspan fill="#f8f8f2">1 humano</tspan> orquestrando <tspan fill="#8be9fd">N agentes</tspan> em paralelo</text>
+
+<!-- fios base -->
+<use href="#p0" class="wire"/><use href="#a1" class="wire"/><use href="#a2" class="wire"/><use href="#a3" class="wire"/><use href="#a4" class="wire"/><use href="#a5" class="wire"/>
+<use href="#b1" class="wire"/><use href="#b2" class="wire"/><use href="#b3" class="wire"/><use href="#b4" class="wire"/><use href="#b5" class="wire"/>
+<!-- fluxo animado -->
+<use href="#p0" class="flow"/><use href="#a1" class="flow"/><use href="#a2" class="flow"/><use href="#a3" class="flow"/><use href="#a4" class="flow"/><use href="#a5" class="flow"/>
+<use href="#b1" class="flow out"/><use href="#b2" class="flow out"/><use href="#b3" class="flow out"/><use href="#b4" class="flow out"/><use href="#b5" class="flow out"/>
+
+<!-- pacotes -->
+<g fill="#8be9fd" filter="url(#gl)">
+<circle r="4"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p0"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2s" begin="0s" repeatCount="indefinite"><mpath href="#a1"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2s" begin=".4s" repeatCount="indefinite"><mpath href="#a2"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2s" begin=".8s" repeatCount="indefinite"><mpath href="#a3"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2s" begin="1.2s" repeatCount="indefinite"><mpath href="#a4"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2s" begin="1.6s" repeatCount="indefinite"><mpath href="#a5"/></animateMotion></circle>
+</g>
+<g fill="#50fa7b" filter="url(#gl)">
+<circle r="4"><animateMotion dur="2.4s" begin=".3s" repeatCount="indefinite"><mpath href="#b1"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2.4s" begin=".9s" repeatCount="indefinite"><mpath href="#b2"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2.4s" begin="1.5s" repeatCount="indefinite"><mpath href="#b3"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2.4s" begin="2.1s" repeatCount="indefinite"><mpath href="#b4"/></animateMotion></circle>
+<circle r="4"><animateMotion dur="2.4s" begin="2.7s" repeatCount="indefinite"><mpath href="#b5"/></animateMotion></circle>
+</g>
+
+<!-- humano -->
+<rect x="24" y="166" width="176" height="68" rx="10" fill="#161b22" stroke="#f1fa8c"/>
+<text x="112" y="194" font-size="16" font-weight="700" fill="#f1fa8c" text-anchor="middle">Thiago</text>
+<text x="112" y="216" font-size="12" fill="#8b949e" text-anchor="middle">spec · review · decide</text>
+
+<!-- orquestrador -->
+<circle cx="340" cy="200" r="78" class="ring"/>
+<circle cx="340" cy="200" r="78" class="ring d"/>
+<circle cx="340" cy="200" r="76" fill="#161b22" stroke="url(#og)" stroke-width="3"/>
+<text x="340" y="190" font-size="16" font-weight="800" fill="url(#og)" text-anchor="middle">Orchestrator</text>
+<text x="340" y="212" font-size="12" fill="#f8f8f2" text-anchor="middle">Claude Code</text>
+<text x="340" y="230" font-size="11" fill="#6272a4" text-anchor="middle">MCP · tools</text>
+
+<!-- agentes -->
+<g font-size="13">
+<rect x="530" y="48" width="200" height="44" rx="8" fill="#161b22" stroke="#30363d"/>
+<circle class="dot" cx="546" cy="64" r="5" fill="#50fa7b"/><text x="558" y="69" fill="#f8f8f2">planner</text><text x="720" y="69" fill="#6272a4" font-size="10" text-anchor="end">spec→tasks</text>
+<rect x="542" y="78" width="176" height="5" rx="2.5" fill="#21262d"/><rect class="bar" x="542" y="78" width="176" height="5" rx="2.5" fill="#bd93f9" style="animation-duration:3.1s"/>
+
+<rect x="530" y="113" width="200" height="44" rx="8" fill="#161b22" stroke="#30363d"/>
+<circle class="dot" cx="546" cy="129" r="5" fill="#50fa7b" style="animation-delay:.3s"/><text x="558" y="134" fill="#f8f8f2">coder:api</text><text x="720" y="134" fill="#6272a4" font-size="10" text-anchor="end">spring·nest</text>
+<rect x="542" y="143" width="176" height="5" rx="2.5" fill="#21262d"/><rect class="bar" x="542" y="143" width="176" height="5" rx="2.5" fill="#8be9fd" style="animation-duration:4.4s"/>
+
+<rect x="530" y="178" width="200" height="44" rx="8" fill="#161b22" stroke="#30363d"/>
+<circle class="dot" cx="546" cy="194" r="5" fill="#50fa7b" style="animation-delay:.6s"/><text x="558" y="199" fill="#f8f8f2">coder:ui</text><text x="720" y="199" fill="#6272a4" font-size="10" text-anchor="end">angular·next</text>
+<rect x="542" y="208" width="176" height="5" rx="2.5" fill="#21262d"/><rect class="bar" x="542" y="208" width="176" height="5" rx="2.5" fill="#8be9fd" style="animation-duration:3.7s"/>
+
+<rect x="530" y="243" width="200" height="44" rx="8" fill="#161b22" stroke="#30363d"/>
+<circle class="dot" cx="546" cy="259" r="5" fill="#f1fa8c" style="animation-delay:.9s"/><text x="558" y="264" fill="#f8f8f2">reviewer</text><text x="720" y="264" fill="#6272a4" font-size="10" text-anchor="end">diff·security</text>
+<rect x="542" y="273" width="176" height="5" rx="2.5" fill="#21262d"/><rect class="bar" x="542" y="273" width="176" height="5" rx="2.5" fill="#ff79c6" style="animation-duration:5s"/>
+
+<rect x="530" y="308" width="200" height="44" rx="8" fill="#161b22" stroke="#30363d"/>
+<circle class="dot" cx="546" cy="324" r="5" fill="#50fa7b" style="animation-delay:1.2s"/><text x="558" y="329" fill="#f8f8f2">tester</text><text x="720" y="329" fill="#6272a4" font-size="10" text-anchor="end">e2e·unit</text>
+<rect x="542" y="338" width="176" height="5" rx="2.5" fill="#21262d"/><rect class="bar" x="542" y="338" width="176" height="5" rx="2.5" fill="#50fa7b" style="animation-duration:4.1s"/>
+</g>
+
+<!-- saída -->
+<rect class="ship" x="780" y="166" width="100" height="68" rx="10" fill="#161b22" stroke="#50fa7b"/>
+<text x="830" y="196" font-size="15" font-weight="800" fill="#50fa7b" text-anchor="middle">ship</text>
+<text x="830" y="216" font-size="11" fill="#8b949e" text-anchor="middle">PR · deploy</text>
+</svg>
